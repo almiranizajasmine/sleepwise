@@ -1,8 +1,4 @@
-/*
- * sleepwise.h
- * BAGIAN 1 - Fondasi: konstanta, struct, deklarasi variabel global, dan daftar prototype.
- * Header ini dipakai oleh SEMUA file .c lainnya.
- */
+
 #ifndef SLEEPWISE_H
 #define SLEEPWISE_H
 
@@ -29,7 +25,7 @@ typedef struct {
     int      id;
     char     nama[50];
     char     email[60];
-    uint32_t passHash;      /* kata sandi disimpan dalam bentuk hash */
+    uint32_t passHash;      
     char     tujuan[120];
 } Akun;
 
