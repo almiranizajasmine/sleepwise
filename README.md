@@ -21,8 +21,3 @@ make
 
 `Makefile` dan `README.md` boleh dikerjakan/di-commit bareng (mis. oleh Anggota 1).
 
-## Saran alur Git
-1. Satu orang membuat repo kosong dan menambahkan semua anggota sebagai collaborator.
-2. Tiap anggota membuat branch sendiri: `git checkout -b bagian-1` (dst).
-3. Commit hanya file bagiannya, mis. `git add akun.c menu.c && git commit -m "Tambah modul akun dan menu"`.
-4. Push lalu buka Pull Request ke `main`. Merge urut Bagian 1 -> 2 -> 3 -> 4.
